@@ -2,11 +2,11 @@
 # kerna installer: downloads the latest release, verifies its checksum and
 # installs it. No root needed: it goes to ~/.local/bin (or /usr/local/bin as root).
 # Read it before you run it:
-#   curl -fsSL https://raw.githubusercontent.com/vam0laa/kerna/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/0xniri/kerna/main/install.sh | sh
 # Language: English, or Turkish when your locale is Turkish (force with KERNA_LANG=tr|en).
 set -eu
 
-BASE="${KERNA_BASE_URL:-https://github.com/vam0laa/kerna/releases/latest/download}"
+BASE="${KERNA_BASE_URL:-https://github.com/0xniri/kerna/releases/latest/download}"
 
 loc="${KERNA_LANG:-${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}}"
 case "$loc" in tr*|TR*) TR=1 ;; *) TR=0 ;; esac
