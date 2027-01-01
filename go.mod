@@ -1,3 +1,3 @@
-module github.com/vam0laa/kerna
+module github.com/0xniri/kerna
 
 go 1.22

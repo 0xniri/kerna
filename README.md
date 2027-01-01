@@ -32,11 +32,11 @@ When nothing is wrong it says so in one line instead of showing you a wall of gr
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/vam0laa/kerna/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/0xniri/kerna/main/install.sh | sh
 ```
 
 No root needed: it installs to `~/.local/bin`, after checking the SHA-256 of the download. Or grab
-a tarball from the [releases](https://github.com/vam0laa/kerna/releases/latest), or `make build`. On Arch, `packaging/arch/PKGBUILD` builds a package from source (not on the AUR yet).
+a tarball from the [releases](https://github.com/0xniri/kerna/releases/latest), or `make build`. On Arch, `packaging/arch/PKGBUILD` builds a package from source (not on the AUR yet).
 
 ## Use
 
